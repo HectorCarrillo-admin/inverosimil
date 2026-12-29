@@ -1,0 +1,217 @@
+# s_pap|Papel y lectura|sustantivos
+paper|péip_e*|papel|
+letter|lét_e*|carta, letra|Me llegó una *carta* con una sola _letr_a, del tamaño de la puerta.
+sheet of paper|shi:t (ao)v péip_e*|hoja de papel|Unión lógica: _sheet_ (lámina) + _of paper_ (de papel) = *hoja*.
+envelope|énv_eloup|sobre|
+stamp|st(ae)mp|estampilla, sello|
+book|buk|libro|El _buc_eador lee un *libro* mojado y pasa las olas con el dedo.
+notebook|nóutbuk|cuaderno, libreta|Unión lógica: _note_ (nota) + _book_ (libro) = *cuaderno*.
+newspaper|niúspeip_e*|periódico|Unión lógica: _news_ (noticias) + _paper_ (papel) = *periódico*.
+news|niú:s|noticias|Los _ñus_ presentan las *noticias* mientras cruzan el río.
+warning|w(ao)*nin|aviso, advertencia|El _guar_dia pega un *aviso* en su propia frente.
+magazine|m(ae)g_ezi:n|revista|El _mag_o sale de la *revista* y se lleva el crucigrama.
+pen|pen|bolígrafo|El *bolígrafo* llora de _pen_a y la carta queda azul.
+pencil|péns_el|lápiz|El *lápiz* se _pens_iona cuando se le acaba la punta.
+# s_gen|Hombre, mujer y niños|sustantivos
+man|m(ae)n|hombre|El *hombre* se peina con _man_teca y resbalan las moscas.
+woman|wúm_en|mujer|Una *mujer* lanza un _bum_erán y le vuelve con el mercado hecho.
+guy|gái|tipo, muchacho|El *muchacho* toca la _gai_ta y le bailan los zapatos.
+girl|g(eo)*l|niña, chica|La *niña* le pone _guirn_aldas al tiburón para su cumpleaños.
+boy|bói|niño, chico|«_Voy_», dice el *niño*, y llega cinco años después, ya con barba.
+old man|óuld m(ae)n|anciano|Unión lógica: _old_ (viejo) + _man_ (hombre) = *anciano*.
+old woman|óuld wúm_en|anciana|Unión lógica: _old_ (viejo) + _woman_ (mujer) = *anciana*.
+baby|béibi|bebé|
+child|cháild|niño, hijo pequeño|En _Chil_e un *niño* desenrolla el país para medirlo.
+# s_fam|Amigos y familia|sustantivos
+friend|frend|amigo|Mi *amigo* es el _fren_o del bus: siempre está cuando lo necesito.
+husband|h(ae)zb_end|esposo|El *esposo* hace _jazz_ con las ollas a las tres de la mañana.
+wife|wáif|esposa|La *esposa* tiene mejor señal que el _wifi_: se entera de todo.
+father|fá:d_e*|padre, papá|Un _fad_o portugués hace llorar a mi *papá* y también a su bigote.
+mother|mád_e*|madre, mamá|La *mamá* es de _made_ra fina: tallada a mano y no se tuerce.
+parents|p(ae)r_ents|padres, papás|Mis *papás* se _paran_ en la cabeza para ver las noticias.
+son|san|hijo|El *hijo* es un _san_to… hasta que se le cae la aureola en la sopa.
+daughter|d(ao)t_e*|hija|La *hija* del rey pide una _dot_e de mil helados.
+brother|brád_e*|hermano|Mi *hermano* se _broncea_ con la luz de la nevera.
+sister|síst_e*|hermana|Mi *hermana* vive en una _cist_erna y sale a saludar por la llave.
+# s_tra|Trabajo y profesiones|sustantivos
+job|ll(ao)b|trabajo, empleo|El _joy_ero consigue *trabajo* puliéndole los dientes al rey.
+profession|pr_eférsh_en|profesión|
+student|stiúd_ent|estudiante|
+professor|pr_efés_e*|profesor universitario|
+teacher|tí:ch_e*|profesor, maestro|Unión lógica: _teach_ (enseñar) + _er_ (el que lo hace) = *profesor*.
+doctor|d(ao)kt_e*|médico|
+nurse|n(eo)*s|enfermera|La *enfermera* pone inyecciones a _nues_ y las nueces lloran.
+president|prés_id_ent|presidente|
+director|dirékt_e*|director|
+manager|m(ae)n_ell_e*|gerente, encargado|El *gerente* _maneja_ la oficina con timón y pito.
+employee|emplóií|empleado|
+waiter|wéit_e*|mesero|Unión lógica: _wait_ (esperar) + _er_: el que espera tu orden, *mesero*.
+secretary|sékr_eteri|secretario|
+freelancer|frí:l(ae)ns_e*|independiente|Un *independiente* cobra con una _lanza_ y todos pagan a tiempo.
+tourist|túrist|turista|
+minister|mínist_e*|ministro|
+judge|llach|juez|El *juez* llega en _yat_e a la corte y multa a las olas.
+# s_ide|Ideas y sociedad|sustantivos
+idea|aidí_e|idea|
+truth|tru:z|verdad|La *verdad* salió nadando: era una _truch_a con anteojos.
+political party|p_elít_ik_el pá*ti|partido político|
+politics|p(ao)l_itiks|política|
+custom|kást_em|costumbre|
+religion|rilíll_en|religión|
+# s_nom|Nombre y personas|sustantivos
+name|néim|nombre|
+last name|l(ae)st néim|apellido|Unión lógica: _last_ (último) + _name_ (nombre) = *apellido*.
+person|p(eo)*s_en|persona|
+people|pí:p_el|gente|La *gente* fuma _pip_as de burbujas y flota hasta el trabajo.
+society|s_esái_eti|sociedad|
+# s_rop|Ropa|sustantivos
+clothes|klóuz|ropa|La *ropa* se escapa del _clós_et de noche y se va a bailar.
+size|sáiz|talla, tamaño|«¿Es esta su *talla*?». «¡_Sí, se_ñor!», contesta el pantalón.
+coat|kóut|abrigo|Una _cot_orra se pone mi *abrigo* y habla con acento ruso.
+suit|su:t|traje|En la _suit_e del hotel, un *traje* duerme solo con corbata.
+jacket|ll(ae)k_et|chaqueta|Un _jaque_ mate: el rey se queda sin *chaqueta* y con frío.
+sweater|swét_e*|suéter|
+shirt|sh(eo)*t|camisa|Mi *camisa* cuenta un _chist_e y se le caen los botones de la risa.
+T-shirt|tí: sh(eo)*t|camiseta|Unión lógica: _T_ (su forma de letra T) + _shirt_ (camisa) = *camiseta*.
+tie|tái|corbata|Un _tai_landés pesca con *corbata* y pica un delfín elegante.
+blouse|bláus|blusa|
+bra|bra:|brasier|
+pants|p(ae)nts|pantalones|
+skirt|sk(eo)*t|falda|En la _escar_cha patina una *falda* sin nadie adentro.
+belt|belt|cinturón|El *cinturón* se cree es_belt_o y le aprieta la barriga a la luna.
+underwear|ánd_e*w(ae)_e*|ropa interior|Unión lógica: _under_ (debajo) + _wear_ (vestir) = *ropa interior*.
+panties|p(ae)ntis|calzones|
+stockings|st(ao)kins|medias largas|El e_stoc_ de *medias* se escapa de la bodega en puntitas.
+socks|s(ao)ks|medias, calcetines|El _soc_io solo invierte en *medias* sin pareja.
+# s_zap|Zapatos y accesorios|sustantivos
+shoes|shu:s|zapatos|Mis *zapatos* se comen un _chu_zo cada uno antes de caminar.
+boots|bu:ts|botas|
+scarf|ska:*f|bufanda|El e_scar_abajo tejió una *bufanda* de tres kilómetros.
+hat|h(ae)t|sombrero, gorro|Un _jet_ privado aterriza sobre mi *sombrero*.
+gloves|glavs|guantes|Los *guantes* son _glob_os: aplaudo y salgo flotando.
+bathing suit|béidin su:t|traje de baño|Unión lógica: _bathing_ (bañarse) + _suit_ (traje) = *traje de baño*.
+bikini|bikíni|bikini|
+umbrella|ambrél_e|paraguas|El *paraguas* tiene _hambr_e y se come la lluvia con cuchara.
+glasses|gl(ae)s_es|gafas|Unión lógica: _glass_ (vidrio) + _es_: dos vidrios, *gafas*.
+# s_tel|Telas y materiales|sustantivos
+cloth|kl(ao)z|tela|Una e_closión_ de huevos llena la *tela* de pollitos estampados.
+silk|silk|seda|La *seda* _silb_a cuando la planchan: se cree tetera.
+wool|wul|lana|Un _bul_dog de *lana* se deshilacha cuando ladra.
+rag|r(ae)g|trapo|El *trapo* pide un _reg_alo de cumpleaños: otro mugre.
+material|m_etíri_el|material|
+plastic|pl(ae)stik|plástico|
+cardboard|ká*dbo*d|cartón|Un _card_enal de *cartón* bendice la lluvia y se arrepiente.
+metal|mét_el|metal|
+wood|wud|madera|Un muñeco de _vud_ú de *madera* le pincha el dedo a la bruja.
+natural|n(ae)chr_el|natural|
+# s_tim|Tiempo y reloj|sustantivos
+time|táim|tiempo, hora|El *tiempo* usa _tai_chí: se mueve lento cuando lo miras.
+history|híst_eri|historia|
+date|déit|fecha|En la *fecha* de mi cumpleaños me regalan un _dát_il por año.
+age|éich|edad|«¡_Eche_!», dice el costeño al ver su *edad* en la torta: ochocientas velas.
+year|í_e*|año|Cada *año* la _hie_dra le celebra cumpleaños a la pared.
+day|déi|día|
+hour|áu_e*|hora|
+minute|mín_et|minuto|
+second|sék_end|segundo|
+schedule|skéllul|horario, agenda|El e_squele_to tiene el *horario* lleno: está en los huesos.
+clock|kl(ao)k|reloj|El *reloj* pone huevos y hace _cloc_, _cloc_, _cloc_.
+# s_hoy|Hoy, ayer y mañana|sustantivos
+today|t_edéi|hoy|Unión lógica: _to_ (a) + _day_ (día): al día, *hoy*.
+yesterday|iést_e*dei|ayer|*Ayer* me puse un _yes_o de chocolate y hoy ya no tengo pierna.
+tomorrow|t_em(ao)rou|mañana|*Mañana* me _tomo_ un _ro_n con el futuro, a ver qué cuenta.
+the day after tomorrow|d_e déi (ae)ft_e* t_em(ao)rou|pasado mañana|Unión lógica: _day_ (día) + _after_ (después) + _tomorrow_ (mañana) = *pasado mañana*.
+morning|mó:*nin|la mañana|Por la *mañana* una _mor_sa toca la trompeta y el sol se tapa los oídos.
+afternoon|(ae)ft_e*nú:n|la tarde|Unión lógica: _after_ (después) + _noon_ (mediodía) = *la tarde*.
+night|náit|la noche|En la *noche* juego _naip_es con los búhos y hacen trampa.
+# s_sem|Semana y mes|sustantivos
+week|wi:k|semana|La _Wik_ipedia se demora una *semana* leyéndose a sí misma.
+weekend|wí:kend|fin de semana|Unión lógica: _week_ (semana) + _end_ (fin) = *fin de semana*.
+holiday|h(ao)l_idei|día festivo|El *festivo* llega con _jol_gorio, en pantuflas y sin afán.
+month|manz|mes|Cada *mes* el árbol da una sola _manz_ana con calendario.
+Monday|mándei|lunes|El *lunes* lo _mand_an a uno a trabajar: _mand_-day.
+Tuesday|tiúsdei|martes|El *martes* _tus_ zapatos van a clase y tú te quedas.
+Wednesday|wénsdei|miércoles|El *miércoles* la ver_güenz_a se quita la bolsa de la cabeza.
+Thursday|z(eo)*sdei|jueves|_Ser s_ordo el *jueves* es una ventaja: ese día ensayan los gallos.
+Friday|fráidei|viernes|El *viernes* un _frai_le baila salsa con sotana de lentejuelas.
+Saturday|s(ae)t_e*dei|sábado|El *sábado* _Satur_no invita a fiesta y presta los anillos.
+Sunday|sándei|domingo|El *domingo* el _san_to se quita la aureola y hace siesta.
+# s_mes|Los doce meses|sustantivos
+January|ll(ae)niueri|enero|
+February|fébrueri|febrero|
+March|ma:*ch|marzo|
+April|éipr_el|abril|
+May|méi|mayo|
+June|llu:n|junio|
+July|llulái|julio|
+August|(ao):g_est|agosto|
+September|septémb_e*|septiembre|
+October|(ao)któub_e*|octubre|
+November|nouvémb_e*|noviembre|
+December|disémb_e*|diciembre|
+# s_med|Medidas|sustantivos
+meter|mí:t_e*|metro (medida)|
+kilometer|kil(ao)m_et_e*|kilómetro|
+kilogram|kíl_egr(ae)m|kilogramo|
+ton|tan|tonelada|El _tan_que pesa una *tonelada* y hace dieta de tornillos.
+# s_cli|Clima y estaciones|sustantivos
+weather|wéd_e*|clima, tiempo|El *clima* es un _huésped_ necio: siempre deja la ducha abierta.
+summer|sám_e*|verano|En *verano* la _sam_ba se baila sobre una sartén.
+sun|san|sol|El *sol* es un _san_dwich de luz: lo muerdo y bronceo por dentro.
+heat|hi:t|calor|Con este *calor* un _jit_omate suda salsa.
+winter|wínt_e*|invierno|El *invierno* _vint_age usa la nieve de la abuela.
+cold|kóuld|frío|Igual que el adjetivo: el _col_chón de hielo da *frío*.
+Christmas|krísm_es|Navidad|En *Navidad* me doy en la _crisma_ con una bola del árbol y suena un villancico.
+snow|snóu|nieve|La *nieve* es muy e_snob_: solo cae en barrios elegantes.
+rain|réin|lluvia|La _rein_a de la *lluvia* saluda con un trapero.
+spring|sprin|primavera|En *primavera* las flores hacen un e_sprin_t y llegan antes que el sol.
+fall|f(ao):l|otoño|En *otoño* las hojas caen: es la misma palabra que _fall_ (caer).
+air|(ae)_e*|aire|
+# s_fie|Fiesta y viajes|sustantivos
+party|pá*ti|fiesta|En la *fiesta* la torta se _part_e sola y se reparte bailando.
+vacation|veikéish_en|vacaciones|
+trip|trip|viaje|La _trip_ulación del *viaje* son tres gallinas con casco.
+excursion|iksk(eo)*sh_en|excursión|
+music|miúsik|música|
+noise|nóis|ruido|El *ruido* es una _nuez_ rompiéndose con altavoz.
+# s_cue|Cuerpo y cara|sustantivos
+body|b(ao)di|cuerpo|Mi *cuerpo* se va a la _bod_a y me deja la cabeza en casa.
+head|hed|cabeza|En la *cabeza* tengo un _ajed_rez: pienso y me dan jaque.
+face|féis|cara|El _fais_án me presta su *cara* para la foto de la cédula.
+eye|ái|ojo|«¡_Ay_!», dice el *ojo* cuando ve la cebolla.
+ear|í_e*|oreja, oído|Una _hie_rba me sale del *oído* y la riego con música.
+nose|nóus|nariz|«_No s_é», dice la *nariz*, y se encoge de hombros.
+mouth|máuz|boca|El _mau_llido sale de mi *boca* cuando pido leche.
+tooth|tu:z|diente|El *diente* se cree _tu z_apato y pide cordones.
+throat|zróut|garganta|Por la *garganta* baja un _tro_te de caballos con pastillas de menta.
+# s_tor|Tronco y órganos|sustantivos
+chest|chest|pecho|Me cuentan un _chist_e y el *pecho* se me abre como un clóset.
+back|b(ae)k|espalda|En la *espalda* llevo un _bac_hiller que me dicta la tarea.
+heart|ha:*t|corazón|Mi *corazón* está _hart_o de poemas y pide matemáticas.
+liver|lív_e*|hígado|El *hígado* se compra una _Bib_lia y le reza a la grasa.
+kidney|kídni|riñón|El *riñón* pide un _kit_ de buceo para trabajar.
+blood|blad|sangre|El vampiro es _blan_do: ve *sangre* y se desmaya.
+stomach|stám_ek|estómago|
+# s_ext|Brazos y piernas|sustantivos
+arm|a:*m|brazo|El *brazo* sale del _arm_ario buscando a su dueño.
+elbow|élbou|codo|_El bo_mbero apaga incendios con el *codo*.
+wrist|rist|muñeca (del brazo)|La *muñeca* se _ri_e, _sí t_antas pulseras le hacen cosquillas.
+hand|h(ae)nd|mano|La *mano* de la _gent_e vota sola y después saluda.
+finger|fíng_e*|dedo|El *dedo* _finge_ ser un gusano y engaña a la gallina.
+leg|leg|pierna|La *pierna* camina una _leg_ua y me manda una postal.
+knee|ni:|rodilla|La *rodilla* tiene un _ni_do y no puedo arrodillarme: están empollando.
+ankle|(ae)nk_el|tobillo|Me amarro un _anc_la al *tobillo* para no volarme con el viento.
+foot|fut|pie|Del _fút_bol: es con el *pie*, aunque el pie prefiere el ajedrez.
+weight|wéit|peso|Se parece a _weigh_ (pesar): lo que pesas es tu *peso*.
+height|háit|estatura|Tengo una *estatura* tan alta que en _Hait_í me ven la cabeza.
+# s_ani|Animales|sustantivos
+animal|(ae)n_em_el|animal|
+dog|d(ao)g|perro|El *perro* es un _dog_ma: nadie duda de su cola.
+cat|k(ae)t|gato|El *gato* sirve de _cat_ador de sofás: «añejo, con notas de queso».
+horse|ho:*s|caballo|El *caballo* sale del _hor_no relinchando pan caliente.
+donkey|d(ao)nki|burro|_Don Qui_jote cambia a Rocinante por un *burro* eléctrico.
+cow|káu|vaca|La *vaca* masca _cau_cho y hace bombas de leche.
+ox|(ao)ks|buey|El *buey* respira con _ox_ígeno: arar en la Luna no es fácil.
+sheep|shi:p|oveja|La *oveja* tiene un _chip_ y cuenta humanos para dormir.
+hen|hen|gallina|Un _gen_io sale del huevo y la *gallina* pide tres deseos.
+bird|b(eo)*d|pájaro|El *pájaro* _bord_a su propio nido con hilo dental.

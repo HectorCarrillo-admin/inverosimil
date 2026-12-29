@@ -1,0 +1,275 @@
+# s_doc|Documentos y equipaje|sustantivos
+documentation|dokiumentéish_en|documentación|
+passport|p(ae)spo*t|pasaporte|
+police|p_olís|policía|
+customs|kást_ems|aduana|En la *aduana* me revisan la _cáscara_ del banano con lupa.
+baggage|b(ae)guich|equipaje|El _baga_zo de la caña viaja como *equipaje* y paga exceso.
+suitcase|sú:tkeis|maleta|Unión lógica: _suit_ (traje) + _case_ (caja): caja para trajes, *maleta*.
+briefcase|brí:fkeis|maletín|Del *maletín* sale una _bris_a que despeina a los abogados.
+travel bag|tr(ae)v_el b(ae)g|bolsa de viaje|Unión lógica: _travel_ (viajar) + _bag_ (bolsa).
+package|p(ae)kich|paquete|
+bag|b(ae)g|bolso, bolsa|Un _vag_o duerme dentro de mi *bolso* y pide otra cobija.
+laptop|l(ae)ptop|computador portátil|Unión lógica: _lap_ (regazo) + _top_ (encima): el *portátil* va sobre las piernas.
+video camera|vídiou k(ae)mra|cámara de video|
+camera|k(ae)mra|cámara de fotos|
+line|láin|fila, línea|
+control|k_entróul|control|
+help|help|ayuda|Igual que el verbo: _el p_ez pide *ayuda* para cruzar la calle.
+entrance|éntr_ens|entrada|
+exit|éksit|salida|El _éxit_o me espera en la *salida* con un ramo de flores.
+right|ráit|derecha|Un _ray_o parte el mapa y todo queda a la *derecha*.
+left|left|izquierda|El _lif_ting solo le quedó en la cara *izquierda*.
+# s_aer|Aeropuerto y estaciones|sustantivos
+airport|(ae)_e*po*t|aeropuerto|
+gate|guéit|puerta de embarque|Un _gat_o sella los pasabordos en la *puerta de embarque*.
+port|po:*t|puerto|
+train station|tréin stéish_en|estación de tren|
+bus station|bas stéish_en|estación de bus|
+subway station|sábwei stéish_en|estación de metro|Unión lógica: _sub_ (debajo) + _way_ (camino) + _station_: *estación de metro*.
+# s_avi|Avión y transporte|sustantivos
+plane|pléin|avión|Un _plan_o de papel se dobla solo y se vuelve *avión*.
+flight|fláit|vuelo|El _flau_tista toca durante el *vuelo* y el piloto baila.
+ship|ship|barco|El _chip_ del celular es un *barco* para hormigas marineras.
+train|tréin|tren|
+subway|sábwei|metro|Unión lógica: _sub_ (debajo) + _way_ (camino) = *metro*.
+streetcar|strí:tka:*|tranvía|Unión lógica: _street_ (calle) + _car_ (carro) = *tranvía*.
+bus|bas|bus|
+taxi|t(ae)ksi|taxi|
+# s_car|Carro y carretera|sustantivos
+car|ka:*|carro|
+garage|g_erá:sh|garaje|
+motorcycle|móut_e*saik_el|moto|
+bicycle|báisik_el|bicicleta|
+freeway|frí:wei|autopista|Unión lógica: _free_ (libre) + _way_ (camino) = *autopista*.
+road|róud|carretera|La *carretera* se _ro_bó mis llantas y ahora va rodando ella.
+way|wéi|camino|Un _buey_ sentado en mitad del *camino* cobra peaje.
+gas station|g(ae)s stéish_en|gasolinera|Unión lógica: _gas_ (gasolina) + _station_ (estación).
+# s_par|Parada y boletos|sustantivos
+stop|st(ao)p|parada|La señal de _stop_ está sentada en la *parada*, leyendo el periódico.
+platform|pl(ae)tfo*m|andén, plataforma|
+track|tr(ae)k|vía, carril|Un _trac_tor se subió a la *vía* y el tren le pita con respeto.
+timetable|táimteib_el|horario (de transporte)|Unión lógica: _time_ (tiempo) + _table_ (tabla) = *horario*.
+ticket|tík_et|boleto, tiquete|
+# s_asi|Asiento y clase|sustantivos
+seat|si:t|asiento|En la _cit_a romántica, mi pareja resultó ser un *asiento* muy tímido.
+class|kl(ae)s|clase|
+first class|f(eo)*st kl(ae)s|primera clase|
+second class|sék_end kl(ae)s|segunda clase|
+cabin|k(ae)bin|camarote, cabina|
+# s_hot|Hotel|sustantivos
+hotel|houtél|hotel|
+room|ru:m|habitación, cuarto|En mi *cuarto* una vaca _rum_ia la almohada.
+number|námb_e*|número|
+key|ki:|llave|Abro la puerta con una _ki_wi y la *llave* me la como en ensalada.
+elevator|él_eveit_e*|ascensor|El *ascensor* _eleva_ hasta los precios.
+stairs|st(ae)_e*s|escaleras|Las *escaleras* _está_n de pie, cansadas de que las pisen.
+floor|flo:*|piso, planta|En cada *piso* del edificio crece una _flor_ con timbre propio.
+hallway|h(ao):lwei|pasillo|Unión lógica: _hall_ (vestíbulo) + _way_ (camino) = *pasillo*.
+# s_sal|Sala|sustantivos
+living room|lívin ru:m|sala|Unión lógica: _living_ (vivir) + _room_ (cuarto) = *sala*.
+furniture|f(eo)*nich_e*|muebles|Los *muebles* entraron en _furi_a y ahora se sientan ellos en mí.
+sofa|sóuf_e|sofá|
+armchair|á:*mch(ae)_e*|sillón|Unión lógica: _arm_ (brazo) + _chair_ (silla): silla con brazos, *sillón*.
+chair|ch(ae)_e*|silla|La *silla* se compró una _cha_queta y ya nadie se le sienta.
+table|téib_el|mesa|Hago surf en la _tabl_a de la *mesa* con la sopa servida.
+rug|rag|alfombra|El _rug_ido sale de la *alfombra*: el tigre nunca se fue.
+telephone|tél_efoun|teléfono|
+television|tél_evish_en|televisión|
+radio|réidiou|radio|
+remote control|rimóut k_entróul|control remoto|
+batteries|b(ae)t_eris|pilas, baterías|
+electricity|ilektrís_iti|electricidad|
+lamp|l(ae)mp|lámpara|
+balcony|b(ae)lk_eni|balcón|
+sunlight|sánlait|luz del sol|Unión lógica: _sun_ (sol) + _light_ (luz) = *luz del sol*.
+# s_dor|Dormitorio|sustantivos
+bedroom|bédru:m|dormitorio|Unión lógica: _bed_ (cama) + _room_ (cuarto) = *dormitorio*.
+curtain|k(eo)*t_en|cortina|
+closet|kl(ao)s_et|clóset, armario|
+bed|bed|cama|Mi *cama* _beb_e café y por eso no me deja dormir.
+sheet|shi:t|sábana|Una _chit_a corre por la casa con mi *sábana* como capa.
+blanket|bl(ae)nk_et|cobija, manta|La *cobija* se puso _blan_ca del susto: vio un fantasma sin sábana.
+comforter|kámf_e*t_e*|edredón|Un *edredón* muy _confort_able te da palmaditas en la espalda.
+# s_ban|Baño|sustantivos
+bathroom|b(ae)zru:m|baño|Unión lógica: _bath_ (baño) + _room_ (cuarto) = *baño*.
+sink|sink|lavamanos|Tengo _cinc_o *lavamanos* y ninguno se lleva bien con el jabón.
+shower|sháu_e*|ducha|En la *ducha* hago un _show_ y aplauden los champús.
+soap|sóup|jabón|Preparo _sop_a de *jabón* y todos hablan con burbujas.
+towel|táu_el|toalla|
+toilet paper|tóil_et péip_e*|papel higiénico|Unión lógica: _toilet_ (inodoro) + _paper_ (papel).
+toothbrush|tú:zbrash|cepillo de dientes|Unión lógica: _tooth_ (diente) + _brush_ (cepillo).
+toothpaste|tú:zpeist|crema dental|Unión lógica: _tooth_ (diente) + _paste_ (pasta).
+# s_coc|Cocina|sustantivos
+kitchen|kích_en|cocina|En la *cocina* una _quinc_eañera baila el vals con la olla.
+stove|stóuv|estufa|El e_stof_ado prende la *estufa* con la punta de la lengua.
+refrigerator|rifríll_ereit_e*|nevera, refrigerador|
+washing machine|w(ao)shin m_eshí:n|lavadora|Unión lógica: _washing_ (lavar) + _machine_ (máquina) = *lavadora*.
+microwave|máikr_eweiv|microondas|
+dishwasher|díshw(ao)sh_e*|lavaplatos|Unión lógica: _dish_ (plato) + _washer_ (que lava) = *lavaplatos*.
+# s_pla|Plato y vaso|sustantivos
+plate|pléit|plato|
+serving dish|s(eo)*vin dish|fuente, bandeja de servir|Unión lógica: _serving_ (servir) + _dish_ (plato) = *fuente*.
+tray|tréi|bandeja|Un _tray_ecto en *bandeja*: el mesero me lleva a mí hasta la casa.
+glass|gl(ae)s|vaso, vidrio|Un _glac_iar entero cabe en mi *vaso* de limonada.
+cup|kap|taza|La *taza* lleva _cap_a y vuela para salvar al café.
+bottle|b(ao)t_el|botella|
+can|k(ae)n|lata|Una _can_ica vive en una *lata* y se queja del ruido.
+frying pan|fráin p(ae)n|sartén|Unión lógica: _frying_ (freír) + _pan_ (cazuela) = *sartén*.
+pot|p(ao)t|olla|Una *olla* _pot_ente levanta la tapa y ruge.
+saucepan|s(ao):sp(ae)n|cacerola|Unión lógica: _sauce_ (salsa) + _pan_ (cazuela) = *cacerola*.
+# s_cub|Cubiertos|sustantivos
+silverware|sílv_e*w(ae)_e*|cubiertos|Los *cubiertos* _silb_an para que llegue la comida.
+spoon|spu:n|cuchara|La *cuchara* se llenó de e_spu_ma y se afeitó.
+fork|fo:*k|tenedor|El *tenedor* hace _fuerz_a: levanta un piano y lo pincha.
+knife|náif|cuchillo|El _naipe_ más peligroso de la baraja es el *cuchillo* de corazones.
+napkin|n(ae)pkin|servilleta|Un _napo_litano usa la pizza como *servilleta*.
+toothpick|tú:zpik|palillo|Unión lógica: _tooth_ (diente) + _pick_ (picar) = *palillo*.
+# s_cos|Cosas|sustantivos
+thing|zin|cosa|Una *cosa* con _cin_turón entra a la fiesta y nadie sabe qué es.
+object|(ao)bllekt|objeto|
+machine|m_eshí:n|máquina|
+example|igz(ae)mp_el|ejemplo|
+# s_pai|País y ciudad|sustantivos
+country|kántri|país, campo|El *país* entero _cant_a el himno en la ducha.
+nationality|n(ae)sh_en(áe)l_iti|nacionalidad|
+language|l(ae)nguich|idioma|El *idioma* se sienta en mi _leng_ua y no me deja comer.
+border|bó*d_e*|frontera|En la *frontera* hay un _borda_do que dice «hasta aquí».
+region|rí:ll_en|región|
+city|síti|ciudad|En la *ciudad*, cada semáforo tiene una _cit_a con una bocina.
+town|táun|pueblo|En el *pueblo* un _taú_r apuesta la iglesia y la pierde.
+neighborhood|néib_e*jud|barrio, vecindario|En mi *barrio* hay una _nev_era en cada esquina, dando frío gratis.
+# s_cas|Casa y edificio|sustantivos
+house|háus|casa|Mi *casa* es una _jau_la de lujo, con canario mayordomo.
+building|bíldin|edificio|Unión lógica: de _build_ (construir): lo construido, el *edificio*.
+apartment|_epá*tm_ent|apartamento|
+housing development|háusin divél_epm_ent|urbanización|Unión lógica: _housing_ (vivienda) + _development_ (desarrollo) = *urbanización*.
+# s_cal|Calle y plaza|sustantivos
+street|stri:t|calle|La *calle* e_stre_na andenes y no deja que nadie la pise.
+avenue|(ae)v_eniu|avenida|
+square|skw(ae)_e*|plaza, cuadrado|En la *plaza* hay una _escue_la de palomas con recreo eterno.
+intersection|int_e*sécsh_en|cruce, intersección|
+corner|kó*n_e*|esquina|En la *esquina* suena una _corne_ta que nadie sopla.
+downtown|dáuntaun|centro de la ciudad|Unión lógica: _down_ (abajo) + _town_ (pueblo): el *centro*.
+beginning|biguínin|principio|Unión lógica: de _begin_ (empezar): el *principio*.
+middle|míd_el|mitad, medio|En el *medio* del desierto alguien _mid_e la arena grano por grano.
+end|end|final|Igual que el verbo: el *final* llega _en d_esorden.
+park|pa:*k|parque|
+garden|gá*d_en|jardín|El _guard_ián del *jardín* les pide la cédula a las abejas.
+fountain|fáunt_en|fuente|El _faun_o vive en la *fuente* y cobra por salpicar.
+# s_hos|Hospital y salud|sustantivos
+hospital|h(ao)spit_el|hospital|
+ambulance|(ae)mbiul_ens|ambulancia|
+pharmacy|fá*m_esi|farmacia|
+pill|pil|pastilla|La *pastilla* necesita una _pil_a para hacer efecto.
+tranquilizer|tr(ae)nk_ilaiz_e*|calmante, tranquilizante|
+antibiotic|(ae)ntibai(áo)tik|antibiótico|
+wound|wu:nd|herida|A la *herida* le pongo un _unt_ado de mantequilla y se duerme.
+Band-Aid|b(ae)nd éid|curita|Unión lógica: _band_ (banda) + _aid_ (ayuda) = *curita*.
+bandage|b(ae)ndich|venda|El _band_ido se roba la *venda* y queda convertido en momia.
+cotton|k(ao)t_en|algodón|La _coto_rra se viste de *algodón* y se cree nube.
+gauze|g(ao):z|gasa|
+injection|inllékch_en|inyección|
+cold|kóuld|resfriado, gripa|Igual que «frío»: el _col_chón de hielo me dejó con *gripa*.
+flu|flu:|gripe fuerte|La _flau_ta tiene *gripe* y toca puros estornudos.
+pain|péin|dolor|Un _pein_e siente *dolor* cada vez que ve un calvo.
+fever|fí:v_e*|fiebre|
+allergy|(ae)l_e*lli|alergia|
+# s_tie|Tiendas|sustantivos
+store|sto:*|tienda|La *tienda* e_stor_nuda y salen volando los precios.
+business|bísn_es|empresa, negocio|Mi _bisn_ieto dirige la *empresa* desde la cuna.
+hypermarket|háip_e*ma*k_et|hipermercado|
+supermarket|sú:p_e*ma*k_et|supermercado|
+restaurant|rést_er(ao)nt|restaurante|
+cafeteria|k(ae)f_etíri_e|cafetería|
+bakery|béik_eri|panadería|En la *panadería* un _vaquer_o arrea croissants.
+watch shop|w(ao)ch sh(ao)p|relojería|Unión lógica: _watch_ (reloj) + _shop_ (tienda) = *relojería*.
+jewelry store|llú:_elri sto:*|joyería|Unión lógica: _jewelry_ (joyas) + _store_ (tienda) = *joyería*.
+shoe store|shu: sto:*|zapatería|Unión lógica: _shoe_ (zapato) + _store_ (tienda) = *zapatería*.
+toy store|tói sto:*|juguetería|Unión lógica: _toy_ (juguete) + _store_ (tienda) = *juguetería*.
+boutique|bu:tí:k|boutique|
+hair salon|h(ae)_e* s_el(ao)n|peluquería|Unión lógica: _hair_ (pelo) + _salon_ (salón) = *peluquería*.
+hardware store|há*dw(ae)_e* sto:*|ferretería|Unión lógica: _hard_ (duro) + _ware_ (artículos) + _store_: tienda de cosas duras, *ferretería*.
+repair shop|rip(ae)_e* sh(ao)p|taller|Unión lógica: _repair_ (reparar) + _shop_ (tienda) = *taller*.
+post office|póust (ao)fis|correo, oficina postal|
+agency|éill_ensi|agencia|
+embassy|émb_esi|embajada|
+# s_pre|Precio y banco|sustantivos
+price|práis|precio|
+gift|guift|regalo|Mi *regalo* es un _guis_o envuelto en papel dorado.
+taxes|t(ae)ks_es|impuestos|El _tax_ista paga *impuestos* en monedas de chocolate.
+bank|b(ae)nk|banco|
+money|máni|dinero|El _maní_ es *dinero* en el país de los elefantes.
+euro|iúrou|euro|
+dollar|d(ao)l_e*|dólar|
+bill|bil|billete, cuenta|El _bil_lar se juega con *billetes* enrollados.
+coin|kóin|moneda|Un _coy_ote entierra una *moneda* y nace un árbol de cambio.
+credit card|kréd_it ka:*d|tarjeta de crédito|
+ATM|éi ti: em|cajero automático|Unión lógica: siglas de _automatic teller machine_: *cajero automático*.
+# s_esc|Escuela|sustantivos
+school|sku:l|colegio, escuela|
+academy|_ek(ae)d_emi|academia|
+high school|hái sku:l|bachillerato|Unión lógica: _high_ (alto) + _school_ (escuela) = *bachillerato*.
+university|iuniv(eo)*s_iti|universidad|
+# s_pan|Pan y acompañantes|sustantivos
+bread|bred|pan|Un _bre_cha se abre en el *pan* y sale una hormiga con casco.
+pasta|pá:st_e|pasta|
+soup|su:p|sopa|
+potatoes|p_etéitous|papas|
+rice|ráis|arroz|El *arroz* echó _raíz_ en el plato y ya da sombra.
+vegetables|véchteb_els|verduras|Las *verduras* son _vege_tarianas: se miran con hambre.
+salad|s(ae)l_ed|ensalada|
+sauce|s(ao):s|salsa|
+egg|eg|huevo|El *huevo* tiene tanto _eg_o que se fríe frente al espejo.
+flour|fláu_e*|harina|Riego la _flor_ y en vez de polen suelta *harina*.
+salt|s(ao)lt|sal|
+menu|méniu|menú|
+# s_car2|Carne|sustantivos
+meat|mi:t|carne|El _mit_o dice que la *carne* canta a medianoche.
+chicken|chík_en|pollo|Un *pollo* _chiqui_to dirige el tránsito a punta de pío.
+veal|vi:l|ternera|La _vil_la entera desfila detrás de una *ternera* con banda presidencial.
+pork|po:*k|cerdo (carne)|
+steak|stéik|bistec, filete|El *bistec* clava una e_stac_a y declara suyo el plato.
+rare|r(ae)_e*|poco hecho, término rojo|Una _re_s *poco hecha* se levanta del plato y se va.
+well done|wel dan|bien cocido|Unión lógica: _well_ (bien) + _done_ (hecho) = *bien cocido*.
+# s_pes|Pescado y preparación|sustantivos
+fish|fish|pescado, pez|La _fich_a de dominó nada como un *pez* y se come al doble seis.
+fried|fráid|frito|El _frai_le sale del aceite *frito* y bendice las papas.
+baked|béikt|asado, horneado|Unión lógica: de _bake_ (hornear) + _ed_ = *horneado*.
+breaded|bréd_ed|apanado|Unión lógica: _bread_ (pan) + _ed_: cubierto de pan, *apanado*.
+# s_pos|Postre y fruta|sustantivos
+dessert|diz(eo)*t|postre|El *postre* está en el _desiert_o: camellos de vainilla y dunas de azúcar.
+fruit|fru:t|fruta|
+orange|(ao)r_ench|naranja|El _oran_gután exprime una *naranja* con las orejas.
+banana|b_en(ae)n_e|banano|
+melon|mél_en|melón|
+pear|p(ae)_e*|pera|
+apple|(ae)p_el|manzana|A la *manzana* le puse mi _ape_llido y ahora hereda.
+strawberry|str(ao):b_eri|fresa|Una *fresa* e_stro_pea el semáforo y todo queda en rojo.
+yogurt|ióug_e*t|yogur|
+cake|kéik|torta, pastel|La *torta* se _que_ja cuando le soplan las velas.
+chocolate|ch(ao)kl_et|chocolate|
+lemon|lém_en|limón|
+ice cream|áis kri:m|helado|Unión lógica: _ice_ (hielo) + _cream_ (crema) = *helado*.
+# s_beb|Café y bebidas|sustantivos
+coffee|k(ao)fi|café|
+tea|ti:|té|El *té* le dice a mi _tí_a cuál es su futuro, y ella no le cree.
+milk|milk|leche|_Mil c_abras hacen fila para donar *leche*.
+sugar|shúg_e*|azúcar|El _chu_cho de la esquina es de *azúcar* y se derrite cuando ladra.
+sweetener|swí:t_en_e*|endulzante, sacarina|Unión lógica: de _sweet_ (dulce): lo que endulza, el *endulzante*.
+water|w(ao)t_e*|agua|Un _guat_ín se baña en mi vaso de *agua* y pide toalla.
+wine|wáin|vino|
+beer|bí_e*|cerveza|La _bí_bora pide una *cerveza* sin espuma, por el bigote.
+alcohol|(ae)lk_eh(ao)l|alcohol|
+# s_nat|Naturaleza|sustantivos
+nature|néich_e*|naturaleza|
+sea|si:|mar|El *mar* siempre dice que _sí_ y por eso está lleno.
+beach|bi:ch|playa|En la *playa* los _bich_os usan bloqueador y gafas.
+river|rív_e*|río|En la _ribe_ra, el *río* se sienta a descansar los pies.
+shore|sho:*|orilla|Un _chor_izo toma el sol en la *orilla* y se asa sin querer.
+lake|léik|lago|
+mountain|máunt_en|montaña|
+forest|f(ao)r_est|bosque|En el *bosque* un _forast_ero saluda de mano a cada pino.
+tree|tri:|árbol|Un *árbol* de _tri_go da panes maduros en abril.
+countryside|kántrisaid|campo|Unión lógica: _country_ (campo) + _side_ (lado) = *campo*.
+exercise|éks_e*saiz|ejercicio|
+sport|spo:*t|deporte|

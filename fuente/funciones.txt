@@ -1,0 +1,266 @@
+# a1|Bueno y malo|adjetivos
+good|gud|bueno|_God_ofredo es tan *bueno* que les plancha la ropa a los ladrones.
+bad|b(ae)d|malo|Un _bad_én *malo* se come las llantas de los carros.
+okay|oukéi|regular, bien|
+better|bét_e*|mejor|La _bete_rraba gana el concurso a la *mejor* verdura y llora morado.
+worse|w(eo)*s|peor|Tener un _hues_o en la sopa es malo; *peor* es que te salude.
+# a2|Grande y pequeño|adjetivos
+greater|gréit_e*|mayor|El _grit_o *mayor* despierta a los muertos, y piden silencio.
+lesser|lés_e*|menor|Mi hermano *menor* sabe _leer_ la sopa de letras y se ríe solo.
+large|la:*ch|grande|Un chorizo _larg_o y *grande* sirve de puente entre dos ciudades.
+big|big|grande|Tengo un _big_ote tan *grande* que lo saco a pasear.
+small|sm(ao):l|pequeño|Un señor *pequeño* vive en el e_smal_te de mi uña y vende helados.
+superior|supíri_e*|superior|
+inferior|infíri_e*|inferior|
+# a3|Bonito y feo|adjetivos
+pretty|príti|bonito|Mi _pri_ma se puso tan *bonita* que el espejo le pidió foto.
+beautiful|biútif_ul|bello, hermoso|El _buit_re más *bello* ganó el reinado y saluda con corona.
+good-looking|gúd lúkin|guapo, apuesto|Unión lógica: _good_ (bueno) + _looking_ (mirar): bueno de mirar, *guapo*.
+ugly|ágli|feo|Un _águi_la *fea* se tapa la cara con las alas.
+# a4|Limpio, caliente y caro|adjetivos
+clean|kli:n|limpio|La _clín_ica está tan *limpia* que las moscas usan pantuflas.
+dirty|d(eo)*ti|sucio|Un _dir_igible *sucio* estornuda y llueve barro.
+hot|h(ao)t|caliente|Una _jot_a *caliente* sale del abecedario echando humo.
+cold|kóuld|frío|El _cold_ón de la cama es de hielo: ¡qué *frío*!
+cheap|chi:p|barato|El _chi_vo más *barato* del mercado viene con cupón en el cuerno.
+expensive|ikspénsiv|caro, costoso|_Pens_ar aquí es *caro*: cobran por idea.
+full|ful|lleno|El _ful_ano está *lleno*: se comió la mesa.
+empty|émpti|vacío|La _emp_anada está *vacía*: adentro hay eco.
+# a5|Listo e interesante|adjetivos
+smart|sma:*t|listo, inteligente|Mi _smart_phone es tan *listo* que me hace las tareas y cobra.
+dumb|dam|tonto|La _dam_a es *tonta*: se esconde detrás de un vidrio.
+intelligent|intélill_ent|inteligente|
+stupid|stiúpid|estúpido|
+capable|kéip_eb_el|capaz|
+sure|shú_e*|seguro|«*Seguro* que llueve _chu_rros», dice el del clima con paraguas de azúcar.
+interesting|íntr_estin|interesante|
+easy|í:si|fácil|_Isi_dro pela naranjas con los codos: para él todo es *fácil*.
+difficult|dífik_elt|difícil|
+# a6|Libre y ocupado|adjetivos
+free|fri:|libre, gratis|Una papa _frí_ta queda *libre* y corre por la autopista.
+busy|bísi|ocupado|El _bis_abuelo está *ocupado*: juega videojuegos con tres controles.
+alone|_elóun|solo|Una _alon_dra *sola* organiza su propia fiesta sorpresa.
+accompanied|_ekámp_enid|acompañado|
+fastened|f(ae)s_end|sujeto, abrochado|_Facun_do va *abrochado* a la silla para no salir volando cuando habla.
+new|niú|nuevo|Un _ñu_ *nuevo*, con etiqueta y garantía, sale de la caja.
+# a7|Joven y fuerte|adjetivos
+young|llan|joven|El _llan_ero más *joven* monta un caballito de mar.
+old|óuld|viejo|Un _ol_or *viejo* sale del baúl y pide bastón.
+tall|t(ao):l|alto|El _tal_lo creció tan *alto* que le hace cosquillas a los aviones.
+short|sho:*t|bajo, corto|Con un _short_ *corto*, la jirafa parece de dos pisos.
+strong|str(ao)n|fuerte|El e_stru_endo más *fuerte* sale de una hormiga levantando pesas.
+weak|wi:k|débil, flojo|La _Wik_ipedia amaneció *débil*: un estornudo le borra las letras.
+sick|sik|enfermo|El p_sic_ólogo está *enfermo* y le recetan un sofá.
+healthy|hélzi|sano|Una _gel_atina *sana* sale a trotar temblando.
+# a8|Delgado, gordo y duro|adjetivos
+thin|zin|fino, delgado|Una _cin_ta es tan *fina* que pasa por debajo de la puerta y espía.
+slim|slim|delgado, esbelto|Una _lim_a *delgada* hace dieta de uñas.
+fat|f(ae)t|gordo|Un _fet_uchini *gordo* hace abdominales en el plato.
+thick|zik|grueso|Un _cic_lista *grueso* infla las llantas con sus cachetes.
+hard|ha:*d|duro|El _jard_ín es tan *duro* que las flores son de concreto.
+soft|s(ao)ft|blando, suave|El _sof_á es tan *blando* que se tragó a tres tías.
+resistant|risíst_ent|resistente|
+# a9|Agradable y feliz|adjetivos
+pleasant|plés_ent|agradable|Se parece a _placen_tero: algo *agradable*.
+nice|náis|simpático, amable|Un _nai_pe *simpático* salta de la baraja y te abraza.
+funny|fáni|gracioso|El _fan_tasma *gracioso* cuenta chistes y se muere otra vez, de risa.
+polite|p_oláit|educado|Un _polít_ico *educado* pide permiso antes de hablar y se queda callado un año.
+happy|h(ae)pi|feliz, alegre|El _jap_onés *feliz* hace origami con el arroz.
+sad|s(ae)d|triste|Un _sed_iento *triste* se bebe sus propias lágrimas y repite.
+content|k_ontént|contento|
+tired|tái_e*d|cansado|Un _tir_ano *cansado* gobierna desde la hamaca.
+# a10|Colores|adjetivos
+color|kál_e*|color|
+white|wáit|blanco|Un _guay_abo *blanco* da camisas planchadas en vez de guayabas.
+black|bl(ae)k|negro|Un _bloc_ de notas *negro* solo se lee con los ojos cerrados.
+blue|blu:|azul|Me pongo una _blu_sa *azul* y las nubes me siguen.
+red|red|rojo|Mi _red_ social se puso *roja* de la vergüenza.
+green|gri:n|verde|El _grin_go se tomó un jugo *verde* y le brotaron hojas.
+yellow|iélou|amarillo|El _hielo_ *amarillo* resultó ser limonada con frío.
+brown|bráun|marrón, café|_Braul_io es un oso *café* que pide café sin azúcar.
+# d1|Afirmar|adverbios
+yes|ies|sí|El _yes_o dice que *sí* a todo: por eso se queda tieso.
+always|(ao):lweis|siempre|La _ol_a *siempre* llega puntual a la oficina.
+also|(ao):lsou|también|Si yo salto _al so_fá, el perro *también*, y el vecino *también*.
+clear|klí_e*|claro|
+exact|igs(ae)kt|exacto|
+true|tru:|cierto, verdadero|Un _tru_eno levanta la mano y jura que todo es *cierto*.
+fair|f(ae)_e*|justo|En la _fer_ia el juez reparte *justo*: medio algodón de azúcar para cada quien.
+the same|d_e séim|igual, lo mismo|Las _sem_illas son *iguales*: todas se llaman Jaime.
+# d2|Negar|adverbios
+no|nóu|no|
+never|név_e*|nunca|La _never_a *nunca* duerme: de noche hace fiestas con los huevos.
+either|í:d_e*|tampoco|Mi l_íder_ no sabe el camino, y yo *tampoco*.
+false|f(ao)ls|falso|
+unfair|anf(ae)_e*|injusto|Unión lógica: _un_ (no) + _fair_ (justo) = *injusto*.
+different|dífr_ent|distinto|
+# d3|Dudar|adverbios
+maybe|méibi|quizás, tal vez|*Quizás* _me vi_ en el espejo; tal vez era otro.
+it depends|it dipénds|depende|
+sometimes|sámtaims|a veces|Unión lógica: _some_ (algunas) + _times_ (veces) = *a veces*.
+if|if|si (condición)|*Si* abres el s_if_ón, sale un mago.
+# d4|Bien y mal|adverbios
+well|wel|bien|El ab_uel_o baila tan *bien* que le aplauden las rodillas.
+badly|b(ae)dli|mal|Unión lógica: _bad_ (malo) + _ly_ (mente) = *mal*.
+like this|láik dis|así|Unión lógica: _like_ (como) + _this_ (esto) = *así*.
+like|láik|como, parecido a|Floto *como* la perrita _Laik_a en el espacio: con casco y galletas.
+# d5|Cantidad|adverbios
+very|véri|muy|La _ver_ja es *muy*, *muy*, *muy* alta: arriba hay nieve.
+a lot|_e l(ao)t|mucho|Gané la _lot_ería y me pagaron *mucho*… en alpiste.
+a little|_e lít_el|un poco|Un _lit_ro es *un poco* de agua para un elefante con hipo.
+enough|ináf|bastante, suficiente|Ya es *suficiente*: la n_inf_a se comió mil galletas.
+all|(ao):l|todo, todos|*Todos* gritan «¡_ol_é!» cuando el toro saluda.
+nothing|názin|nada|Unión lógica: _no_ + _thing_ (cosa): ninguna cosa, *nada*.
+too much|tu: mach|demasiado|_Tú mach_acas *demasiado* ajo: ya huele el planeta entero.
+almost|(ao):lmoust|casi|*Casi* pruebo la _almo_hada: olía a algodón de azúcar.
+# d6|Más y menos|adverbios
+more|mo:*|más|Las _mor_as piden *más* azúcar, y *más*, hasta que la cuchara renuncia.
+less|les|menos|«*Menos* ruido», _les_ dice el león a las hormigas.
+only|óunli|solamente|_On_ce _li_mones y *solamente* uno sabe nadar.
+some|sam|algunos, unos|_Sam_ba: *algunos* la bailan con los codos.
+none|nan|ninguno|La _nan_a canta y *ninguno* se duerme: hay discoteca en la cuna.
+# d7|Cuándo|adverbios
+now|náu|ahora|¡Se hunde la _nau_! *Ahora* mismo saco el flotador.
+before|bifó:*|antes|*Antes* de salir, el _búfa_lo se peina los cuernos.
+after|(ae)ft_e*|después|*Después* de _afeit_arme, la barba vuelve y pide perdón.
+next|nekst|siguiente, próximo|El *siguiente* en la fila viene con un _nex_o: está cosido al anterior.
+while|wáil|mientras|*Mientras* _bail_o, mis zapatos se toman un café.
+still|stil|todavía, aún|*Todavía* escribe con el mismo e_stil_o: con los pies.
+early|(eo):*li|temprano|_Orl_ando llega *temprano*: todavía no han inventado la puerta.
+then|den|luego, entonces|Primero sale el diente; *luego*, el _den_tista sale corriendo.
+late|léit|tarde|Mi corazón _late_ *tarde*: primero me asusto y al rato suena.
+# d8|Dónde|adverbios
+here|hí_e*|aquí|«*Aquí* cabe una _jir_afa», dice el mapa, y señala mi bolsillo.
+there|d(ae)_e*|allí, ahí|*Allí*, a la _der_echa, un pulpo dirige el tránsito.
+opposite|(ao)p_es_et|enfrente|Se parece a _opuest_o: justo *enfrente*.
+next to|nekst tu|junto a|Unión lógica: _next_ (siguiente) + _to_ (a) = *junto a*.
+in front|in frant|delante|*Delante* de mi _frent_e camina mi propia nariz.
+behind|bijáind|detrás, atrás|_Vi jai_bas *detrás* de mí, y todas caminan de lado para disimular.
+near|ní_e*|cerca|La _nie_ve está tan *cerca* que me presta la bufanda.
+far|fa:*|lejos|Un _far_o se fue *lejos* a buscar barcos y se perdió.
+# d9|Dentro, fuera y encima|adverbios
+inside|insáid|dentro|*Dentro* del _incien_so vive un señor que estornuda.
+outside|autsáid|fuera, afuera|Dejé el _aut_o *afuera* y entró solo a pedir agua.
+on|(ao)n|encima, sobre|*Encima* de la mesa hay _on_ce ballenas haciendo fila.
+under|ánd_e*|debajo|*Debajo* de la cama _ande_n los zapatos sin mí.
+# d10|Rápido y lento|adverbios
+fast|f(ae)st|rápido|El _fast_idio pasa *rápido* si le pones patines.
+slow|slóu|lento|El e_slo_gan de la tortuga: «*Lento*, pero con estilo».
+quickly|kuíkli|deprisa|«¡_Quí_tate, _cli_ente!», grita el mesero que corre *deprisa* detrás de una albóndiga.
+slowly|slóuli|despacio|Unión lógica: _slow_ (lento) + _ly_ (mente) = *despacio*.
+ahead|_ehéd|adelante|Una _ajed_recista grita «¡*adelante*!» y galopa en su caballo de madera.
+# s1|Saludos|saludos
+greet|gri:t|saludar|*Saludo* a la _griet_a de la pared y me contesta «¿qué hubo?».
+hello|helóu|hola|
+good morning|gud mó:*nin|buenos días|Unión lógica: _good_ (bueno) + _morning_ (mañana).
+good afternoon|gud (ae)ft_e*nú:n|buenas tardes|Unión lógica: _good_ (bueno) + _afternoon_ (tarde).
+good evening|gud í:vnin|buenas noches (al llegar)|Unión lógica: _good_ (bueno) + _evening_ (noche temprana).
+good night|gud náit|buenas noches (al despedirse)|Unión lógica: _good_ (bueno) + _night_ (noche).
+see you soon|si: iu su:n|hasta pronto|Unión lógica: _see you_ (verte) + _soon_ (pronto).
+goodbye|gudbái|adiós|*Adiós*, dice el _bai_larín, y se va girando hasta otro país.
+# s2|Cortesía|saludos
+please|pli:s|por favor|«*Por favor*, no me arrugues», suplica el _pli_egue del pantalón.
+thank you|z(ae)nkiu|gracias|«¡*Gracias*!», dice el _zanc_udo después de picarme.
+you're welcome|ier wélk_em|de nada|Unión lógica: _you're_ (eres) + _welcome_ (bienvenido) = *de nada*.
+sorry|s(ao)ri|lo siento, perdón|Un _zorr_o me pide *perdón* por comerse el sofá.
+excuse me|ikskiús mi|disculpe|Se parece a «_excús_eme», o sea, *disculpe*.
+# q1|El pirata que pregunta|preguntas
+what?|w(ao)t|¿qué?|«¿*Qué* es esto?», grita el pirata: en el cofre hay un _guat_emalteco durmiendo.
+who?|hu:|¿quién?|«¿*Quién* anda ahí?», pregunta el pirata. «_Ju_an», contesta su pata de palo.
+which?|wich|¿cuál?|«¿*Cuál* sánd_wich_ está vivo?», pregunta el pirata, y los dos levantan la mano.
+why?|wái|¿por qué?|«¿*Por qué*?», llora el pirata, y su loro le ofrece una _guay_aba.
+how?|háu|¿cómo?|«¿*Cómo* se sale?», pregunta el pirata encerrado en una _jau_la con su loro libre.
+when?|wen|¿cuándo?|«¿*Cuándo* será _buen_o el mar?», pregunta el pirata mareado.
+where?|w(ae)_e*|¿dónde?|«¿*Dónde* queda la _gue_rra?», pregunta el pirata en pleno jardín infantil.
+how much?|háu mach|¿cuánto?|Unión lógica: _how_ (cómo) + _much_ (mucho) = *cuánto*. El pirata pregunta cuánto vale el mar.
+how many?|háu méni|¿cuántos?|Unión lógica: _how_ + _many_ (muchos) = *cuántos*. El pirata cuenta _maní_ con el garfio.
+# p1|Personas|pronombres
+I|ái|yo|¡_Ay_, *yo*!, dice cada quien cuando se pisa el propio pie.
+you|iu|tú, usted, ustedes|*Tú* tienes un _yu_nque de sombrero, y *ustedes* también.
+he|hi:|él|*Él* se ríe solo: «_ji_, ji, ji».
+she|shi:|ella|*Ella* pide silencio y estornuda: «¡a_chí_s!».
+it|it|ello, eso (cosas)|*Eso* que se mueve es un _it_inerario con patas.
+we|wi:|nosotros|*Nosotros* compartimos el _wi_fi con las palomas.
+they|déi|ellos, ellas|*Ellos* llegaron _de i_ncógnito y con bigote, hasta los bebés.
+# p2|De quién es|pronombres
+my|mái|mi|*Mi* _maí_z se niega a ser crispeta.
+your|io:*|tu, su, de ustedes|*Tu* _yo_yó volvió solo y con *tu* tarea hecha.
+his|his|su (de él)|Él perdió *su* _his_toria y la busca debajo del sofá.
+her|h(eo)*|su (de ella)|Ella le puso *su* _jer_ga al perro y ahora habla como taxista.
+our|áu_e*|nuestro|El _au_to es *nuestro*: mitad mío, mitad del gato.
+their|d(ae)_e*|su (de ellos)|Ellos dejaron *su* zapato _der_echo en el cajón y salieron con el izquierdo.
+mine|máin|mío|«Esa _min_a de oro es *mía*», dice el topo, con casco y escritura.
+# p3|Este, ese y aquel|pronombres
+this|dis|este, esta, esto|*Este* _dis_co cabe en mi mano y canta en mi oreja: está cerquita.
+that|d(ae)t|ese, esa, eso|*Ese* _dát_il, el del vecino, me saca la lengua.
+that over there|d(ae)t óuv_e* d(ae)_e*|aquel, aquella|Unión lógica: _that_ (ese) + _over there_ (allá) = *aquel*.
+these|di:s|estos, estas|*Estos* _diez_ dedos se fueron de vacaciones juntos.
+those|dóus|esos, esas|*Esos* _dos_ allá se creen tres.
+# p4|Artículos|pronombres
+the|d_e|el, la, los, las|*El* _de_do, *la* deda, *los* dedos: el mismo _de_do los señala a todos.
+a|_e|un, una|Con *una* letra basta para dar *un* bostezo: «¡_a_!».
+some|sam|unos, unas|*Unos* cuantos bailan _sam_ba en la fila del banco.
+# c1|Dirección y destino|enlaces
+to|tu|a, hacia, para|Voy *a* tu casa en _tu_barón: a la orilla y por la sombra.
+towards|t_ouó*ds|hacia|La _toa_lla camina *hacia* la playa sin esperarme.
+until|antíl|hasta|Un _antíl_ope corre *hasta* la nevera y se devuelve por hielo.
+for|fo:*|para, por|Compré un _for_ro *para* la lluvia, para que no se moje.
+by|bái|por, junto a|La _bai_larina pasa *por* la ventana cada mañana en trineo.
+from|fram|desde, de|*Desde* el _fra_sco, un pepino me hace señas.
+# c2|Compañía y unión|enlaces
+with|wiz|con|Un _guis_ante sale *con* bufanda, *con* paraguas y *con* su abuelita.
+without|widáut|sin|Unión lógica: _with_ (con) + _out_ (fuera): *sin*.
+of|(ao)v|de|La lana *de* la _ov_eja es *de* queso.
+in|in|en|
+and|(ae)nd|y|Un _and_én *y* otro andén *y* otro andén se van de viaje.
+but|bat|pero|Quiero volar, *pero* la _bat_a de baño no arranca.
+or|o:*|o|¿_Or_o *o* plata? El pirata pide empanada.
+neither… nor|ní:d_e* no:*|ni… ni|*Ni* _nid_o _ni_ huevo: la gallina vive en hotel.
+that|d(ae)t|que|Dicen *que* el _dat_o es *que* no hay dato.
+because|bik(ao)s|porque|Llego tarde *porque* vengo en _bici, cos_iendo una media.
+# n1|Del 0 al 9|números
+number|námb_e*|número|
+zero|sírou|cero|
+one|wan|uno|El *uno* es un _guan_te con un solo dedo.
+two|tu:|dos|Somos *dos*: yo y _tú_, en una sola camisa.
+three|zri:|tres|
+four|fo:*|cuatro|Un _for_zudo levanta *cuatro* pianos, uno por cada pata.
+five|fáiv|cinco|*Cinco* _fai_sanes juegan baloncesto: equipo completo.
+six|siks|seis|
+seven|sév_en|siete|A las *siete* _se ven_ siete lunas en la sopa.
+eight|éit|ocho|El *ocho* se acuesta y dice: «¡_Ey t_ú, soy infinito!».
+nine|náin|nueve|Una _nan_a arrulla a *nueve* bebés con un solo pie.
+# n2|Del 10 al 19|números
+ten|ten|diez|_Ten_ mis *diez* dedos, y me los devuelves mañana.
+eleven|ilév_en|once|*Once* futbolistas _elev_an el balón y no baja nunca.
+twelve|tuelv|doce|A las *doce*, _tu el_efante se convierte en carroza.
+thirteen|z(eo)*tí:n|trece|3 + la terminación «_teen_»: *trece*.
+fourteen|fo*tí:n|catorce|4 + la terminación «_teen_»: *catorce*.
+fifteen|fiftí:n|quince|5 + la terminación «_teen_»: *quince*.
+sixteen|sikstí:n|dieciséis|6 + la terminación «_teen_»: *dieciséis*.
+seventeen|sev_entí:n|diecisiete|7 + la terminación «_teen_»: *diecisiete*.
+eighteen|eití:n|dieciocho|8 + la terminación «_teen_»: *dieciocho*.
+nineteen|naintí:n|diecinueve|9 + la terminación «_teen_»: *diecinueve*.
+# n3|Decenas y más|números
+twenty|tuénti|veinte|2 + la terminación «_ty_»: *veinte*.
+thirty|z(eo)*ti|treinta|3 + la terminación «_ty_»: *treinta*.
+forty|fó*ti|cuarenta|4 + la terminación «_ty_»: *cuarenta*.
+fifty|fífti|cincuenta|5 + la terminación «_ty_»: *cincuenta*.
+sixty|síksti|sesenta|6 + la terminación «_ty_»: *sesenta*.
+seventy|sév_enti|setenta|7 + la terminación «_ty_»: *setenta*.
+eighty|éiti|ochenta|8 + la terminación «_ty_»: *ochenta*.
+ninety|náinti|noventa|9 + la terminación «_ty_»: *noventa*.
+one hundred|wan hándr_ed|cien|_Juan de R_edondo cumple *cien* años y sopla *cien* velas de un estornudo.
+thousand|záus_end|mil|Un _sau_ce con *mil* brazos aplaude *mil* veces.
+million|míli_en|millón|
+# n4|En orden|números
+first|f(eo)*st|primero|El *primero* en llegar arma la _fiest_a… solo, con eco.
+second|sék_end|segundo|
+third|z(eo)*d|tercero|El _cerd_o llegó *tercero* y se comió la medalla de bronce.
+fourth|fo*z|cuarto|4 (four) + la terminación «_th_»: *cuarto*.
+fifth|fifz|quinto|5 (five) + la terminación «_th_»: *quinto*.
+sixth|siksz|sexto|6 (six) + la terminación «_th_»: *sexto*.
+seventh|sév_enz|séptimo|7 (seven) + la terminación «_th_»: *séptimo*.
+eighth|éitz|octavo|8 (eight) + la terminación «_th_»: *octavo*.
+ninth|náinz|noveno|9 (nine) + la terminación «_th_»: *noveno*.
+tenth|tenz|décimo|10 (ten) + la terminación «_th_»: *décimo*.
