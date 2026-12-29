@@ -8,18 +8,19 @@ import {decir,tuVoz,callar,desbloquear,Grabadora,voces,espera} from './audio.js'
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const P={};const T={};
+const vacio=()=>Object.create(null); // sin propiedades heredadas: las claves pueden venir de la URL
+const P=vacio();const T=vacio();
 for(const t of TABLAS){T[t.id]=t;t.w=t.w.map(([k,en,pr,es,a],i)=>P[k]={k,en,pr,es,a,t:t.id,cab:i==0})}
 const TODAS=Object.values(P);
 const SEC=[['verbos','Verbos'],['sustantivos','Sustantivos'],['adjetivos','Adjetivos'],['adverbios','Adverbios'],['saludos','Saludos y cortesía'],['preguntas','Preguntas'],['pronombres','Pronombres y artículos'],['enlaces','Preposiciones'],['numeros','Números']];
-const porEn={};for(const w of TODAS){const k=w.en.toLowerCase().replace(/\?$/,'');(porEn[k]??=[]).push(w)}
+const porEn=vacio();for(const w of TODAS){const k=w.en.toLowerCase().replace(/\?$/,'');(porEn[k]??=[]).push(w)}
 const IRR={is:'be',am:'be',are:'be',was:'be',were:'be',been:'be',"i'm":'be',"you're":'be',"i'll":'I',has:'have',had:'have',does:'do',did:'do',"don't":'do',"doesn't":'do',"didn't":'do',"can't":'can',cannot:'can',could:'can',"couldn't":'can',"isn't":'be',an:'a',went:'go',saw:'see',seen:'see',knew:'know',thought:'think',ate:'eat',children:'child',shoes:'shoes',him:'he',her:'her',me:'I',born:'be born',tired:'tired'};
 function busca(x){
   let w=x.toLowerCase().replace(/[^a-z']/g,'');const q=k=>porEn[k]?.[0];
   if(!w)return null;
   return q(w)||(IRR[w]&&q(IRR[w].toLowerCase()))||q(w.replace(/'s$/,''))||q(w.replace(/s$/,''))||q(w.replace(/ies$/,'y'))||q(w.replace(/es$/,''))||q(w.replace(/ing$/,''))||q(w.replace(/ing$/,'e'))||q(w.replace(/(.)\1ing$/,'$1'))||q(w.replace(/ed$/,''))||q(w.replace(/d$/,''))||null;
 }
-const F={};for(const d in FRASES)FRASES[d]=FRASES[d].map(([es,en,n,tz],i)=>F[`f${d}-${i+1}`]={k:`f${d}-${i+1}`,es,en,n,tz,d:+d,i:i+1,frase:true});
+const F=vacio();for(const d in FRASES)FRASES[d]=FRASES[d].map(([es,en,n,tz],i)=>F[`f${d}-${i+1}`]={k:`f${d}-${i+1}`,es,en,n,tz,d:+d,i:i+1,frase:true});
 const enFrases=new Set(Object.values(F).flatMap(f=>f.en.split(/\s+/).map(busca).filter(Boolean).map(w=>w.k)));
 const ESEN=TODAS.filter(w=>T[w.t].s!='sustantivos'||w.cab||enFrases.has(w.k));
 const ruta=()=>S.aj.ruta=='completa'?TODAS:ESEN;
@@ -98,7 +99,7 @@ const vencidas=()=>Object.keys(S.w).filter(k=>P[k]&&S.w[k].l>=1&&S.w[k].d<=diaNu
 const pendientes=()=>Object.keys(S.pend).map(item).filter(Boolean);
 
 /* ───────── Vistas ───────── */
-const V={};
+const V=vacio();
 const cab=(t,sub='',atras='')=>`<header class="cab">${atras?`<a class="volver" href="${atras}">${ICO.atras}<span>Volver</span></a>`:''}<h1>${t}</h1>${sub?`<p>${sub}</p>`:''}</header>`;
 const minHoy=()=>Math.floor((S.dias[diaNum()]?.s||0)/60);
 
@@ -138,7 +139,7 @@ V.repaso=()=>{const v=vencidas(),p=pendientes(),n=con('l');return cab('Repaso','
   <section class="hoja"><h2>Contrarreloj</h2><p>Un minuto para ganar velocidad con las palabras que ya asociaste. ${S.rec?`Tu récord: ${S.rec}.`:''}</p>${n>=8?`<button class="btn sec" data-act="contra">Correr un minuto</button>`:`<p class="tenue">Se abre con 8 palabras asociadas. Llevas ${n}.</p>`}</section></div>`};
 
 V.metodo=()=>cab('Método','Lecturas cortas. Vuelve cuando quieras.')+`<div class="cuerpo"><ul class="lecs">${Object.entries(LECCIONES).map(([k,l])=>`<li><a class="hoja" href="#/leccion/${k}"><b>${l.t}</b><small>${S.lec[k]?'Leída':`${l.min} min`}</small></a></li>`).join('')}</ul></div>`;
-V.leccion=id=>{const l=LECCIONES[id];if(!l)return V.metodo();return cab(l.t,'','#/metodo')+`<article class="cuerpo lec">${l.h}<button class="btn" data-act="leida" data-k="${id}">${S.lec[id]?'Volver a la ruta':'Listo, la leí'}</button></article>`};
+V.leccion=id=>{const l=Object.hasOwn(LECCIONES,id)&&LECCIONES[id];if(!l)return V.metodo();return cab(l.t,'','#/metodo')+`<article class="cuerpo lec">${l.h}<button class="btn" data-act="leida" data-k="${id}">${S.lec[id]?'Volver a la ruta':'Listo, la leí'}</button></article>`};
 
 V.progreso=()=>{const r=racha(),m=marcha(),h=diaNum(),dow=(new Date().getDay()+6)%7,ini=h-dow-28;const cel=[...Array(35)].map((_,i)=>{const d=ini+i,x=S.dias[d],mi=Math.round((x?.s||0)/60),f=new Date(d*864e5);return `<i class="${d>h?'fut':cumplio(d)?'si':mi?'algo':''} ${d==h?'es':''}" title="${f.toLocaleDateString('es-CO',{day:'numeric',month:'long',timeZone:'UTC'})}: ${mi} min"></i>`}).join('');
   const tot=Object.values(S.dias).reduce((a,x)=>a+(x.s||0),0),vs=voces();
@@ -158,8 +159,8 @@ V.progreso=()=>{const r=racha(),m=marcha(),h=diaNum(),dow=(new Date().getDay()+6
 const TABS=[['','Ruta','ruta'],['tablas','Tablas','tab'],['repaso','Repaso','rep'],['metodo','Método','met'],['progreso','Progreso','pro']];
 function pintar(subir=true){
   const[,r='',id]=location.hash.replace(/^#/,'').split('/');const f=V[r]||V[''];
-  $('#vista').innerHTML=f(decodeURIComponent(id||''));$('#vista').className='v-'+(r||'inicio');
-  const sec={tabla:'tablas',leccion:'metodo',etapa:''}[r]??r,v=vencidas().length;
+  $('#vista').innerHTML=f(/^[\w-]*$/.test(id||'')?id||'':'');
+  const sec=r=='tabla'?'tablas':r=='leccion'?'metodo':r=='etapa'?'':r,v=vencidas().length;
   $('#nav').innerHTML=TABS.map(([h,t,i])=>`<a href="#/${h}" ${h==sec?'aria-current="page"':''}>${ICO[i]}<span>${t}</span>${h=='repaso'&&v?`<i class="pto" aria-label="${v} por repasar">${v>99?'99+':v}</i>`:''}</a>`).join('');
   $$('.pr[data-p]').forEach(e=>e.innerHTML=pr(e.dataset.p));
   if(subir)scrollTo(0,0);

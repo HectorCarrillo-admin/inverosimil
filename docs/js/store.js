@@ -2,7 +2,17 @@
 const K='inverosimil-v1';
 const base=()=>({v:1,km:0,w:{},f:{},lec:{},reto:{},pend:{},mis:{},dias:{},med:{},rec:0,sinMic:false,aj:{meta:15,voz:'',vel:.85,ruta:'esencial',manos:false}});
 export let S=base();
-const mezcla=o=>{const b=base();return {...b,...o,aj:{...b.aj,...(o.aj||{})}}};
+// Todo lo que se lee (guardado o copia importada) pasa por aquí: solo claves conocidas, solo números donde van números.
+const num=(x,d=0)=>Number.isFinite(+x)?Math.max(0,+x):d;
+const obj=o=>o&&typeof o=='object'&&!Array.isArray(o)?o:{};
+const mapa=(o,f)=>Object.fromEntries(Object.entries(obj(o)).filter(([k])=>/^[\w-]{1,60}$/.test(k)&&k!='__proto__').map(([k,v])=>[k,f(v)]));
+const cuentas=o=>mapa(o,v=>num(v));
+function mezcla(o){
+  const b=base(),a=obj(o.aj);
+  return{v:1,km:num(o.km),w:mapa(o.w,v=>({l:0,d:0,...cuentas(v)})),f:mapa(o.f,cuentas),lec:cuentas(o.lec),reto:cuentas(o.reto),pend:cuentas(o.pend),
+    mis:mapa(o.mis,v=>String(v).slice(0,400)),dias:mapa(o.dias,v=>({s:0,km:0,n:0,r:0,...cuentas(v)})),med:cuentas(o.med),rec:num(o.rec),sinMic:o.sinMic===true,
+    aj:{meta:[10,15,20,30].includes(+a.meta)?+a.meta:b.aj.meta,voz:typeof a.voz=='string'?a.voz.slice(0,200):'',vel:[.65,.85,1].includes(+a.vel)?+a.vel:b.aj.vel,ruta:a.ruta=='completa'?'completa':'esencial',manos:a.manos===true}};
+}
 try{const t=localStorage.getItem(K);if(t)S=mezcla(JSON.parse(t))}catch(e){console.warn('No se pudo leer el progreso',e)}
 let falla=false;
 export const guardar=()=>{try{localStorage.setItem(K,JSON.stringify(S));falla=false}catch(e){if(!falla){falla=true;dispatchEvent(new CustomEvent('sin-espacio'))}}};
